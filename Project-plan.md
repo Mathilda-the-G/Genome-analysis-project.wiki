@@ -11,9 +11,9 @@ store the data? (You might not know that in advance, but pay attention to this a
 work and manage your available space!)
 ● How will you organise your data? (see “Project Organization”
 
-The aim of the project is to perform a DNA assembly, annotation, alignment, expression analysis, protein clustering, and evaluations on chromosome 3 on the species N. japonicum. The project will start with DNA assembly since the data from the paper that will be used is already cleaned. The DNA assembly as a whole is approximated to take a total of 
+The aim of the project is to perform a DNA assembly, annotation, alignment, expression analysis, protein clustering, and evaluations on chromosome 3 on the species N. japonicum. The project will start with DNA assembly since the data from the paper that will be used is already cleaned. The DNA assembly softare that will be used is Flye and is approximated to run for ~6h and the DNA assembly is expected to be done by 2026-04-16.
 
-Multiple softwares will be used for DNA assembly and their corresponding estimated time are: Flye ~6h, Canu ~18h, Pilon ~13h, Deepvariant ~14h, RepeatMasker ~2h, GetOrganelle ~3h. I have also estimated that the softwares for assembly scaffolding and RNA assembly 
+
 
 
 

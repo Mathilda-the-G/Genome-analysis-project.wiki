@@ -11,8 +11,13 @@ store the data? (You might not know that in advance, but pay attention to this a
 work and manage your available space!)
 ● How will you organise your data? (see “Project Organization”
 
-The aim of the project is to perform a DNA assembly, annotation, alignment, expression analysis, protein clustering, and evaluations on chromosome 3 on the species N. japonicum. Multiple softwares will be used for DNA assembly and their corresponding estimated time are: Flye ~6h, Canu ~18h, Pilon ~13h, Deepvariant ~14h, RepeatMasker ~2h, 
-The softwares used for DNA assembly will be flye, canu, pilon, 
+The aim of the project is to perform a DNA assembly, annotation, alignment, expression analysis, protein clustering, and evaluations on chromosome 3 on the species N. japonicum. The project will start with DNA assembly since the data from the paper that will be used is already cleaned. The DNA assembly as a whole is approximated to take a total of 
+
+Multiple softwares will be used for DNA assembly and their corresponding estimated time are: Flye ~6h, Canu ~18h, Pilon ~13h, Deepvariant ~14h, RepeatMasker ~2h, GetOrganelle ~3h. I have also estimated that the softwares for assembly scaffolding and RNA assembly 
+
+
+
+Yahs ~2h, Trinity ~6.5h. 
 
  consisting of assembeling sequencing data and annotating it. To perform the assembling the softwares that are available and will be used are XXX. The estimated time for assembling XXX for the software XXX, and the time for XXX is estimated to be XXX. I have chosen to add a bit more time to these earlier steps since its in the beginning of the project.
 

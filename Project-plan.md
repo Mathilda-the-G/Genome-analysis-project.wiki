@@ -11,4 +11,7 @@ store the data? (You might not know that in advance, but pay attention to this a
 work and manage your available space!)
 ● How will you organise your data? (see “Project Organization”
 
-The aim omf the project is to perform a genome analysis on chromosome 3 of the species N. japonicum consisting of assembeling sequencing data and annotating it. To perform the assembling the softwares 
+The aim of the project is to perform a genome analysis on chromosome 3 of the species N. japonicum consisting of assembeling sequencing data and annotating it. To perform the assembling the softwares that are available and will be used are XXX. The estimated time for assembling XXX for the software XXX, and the time for XXX is estimated to be XXX. I have chosen to add a bit more time to these earlier steps since its in the beginning of the project.
+
+
+The next steps 

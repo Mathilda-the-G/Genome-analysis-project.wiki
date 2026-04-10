@@ -18,6 +18,3 @@ After the RNA is pre-processed it will be mapped using STAR which will take ~30 
 # Extra Analysis
 The extra analysis which will be performed is HiC-scaffolding assembly using Yahs and is expected to take ~1 h. This step is performed after all of the basic analyses and will use the improved assembly as input.
 
-# Time plan
-
-

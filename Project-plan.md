@@ -3,7 +3,7 @@ The aim of the project is to perform a DNA assembly, annotation, alignment, expr
 
 # Workflow
 <p align="center">
-<img width="600" height="600" alt="Genome Analysis(2)" src="https://github.com/user-attachments/assets/70ffcbfe-cac2-4270-ba74-8001e4e4ac48" />
+<img width="600" height="600" alt="Genome Analysis(3)" src="https://github.com/user-attachments/assets/a32c0b26-e62a-4915-b663-9bcdf433c35a" />
 </p>
 
 # Pre-processing

@@ -1,4 +1,3 @@
-# Project Plan
 ## Aim
 The aim of the project is to perform a DNA assembly, annotation, alignment, expression analysis, protein clustering, and evaluations on chromosome 3 on the species N. japonicum.
 

@@ -18,3 +18,31 @@ After the RNA is pre-processed it will be mapped using STAR which will take ~30 
 # Extra Analysis
 The extra analysis which will be performed is HiC-scaffolding assembly using Yahs and is expected to take ~1 h. This step is performed after all of the basic analyses and will use the improved assembly as input.
 
+# Time Plan
+| Completion date | Task | Software | Deadline |
+| --- | --- | --- | --- |
+|10-04-2026 | Project Plan | GitHub | 10-04-2026 |
+| 10-04-2026 | Pre-Processing DNA | FastQC |  |
+| 10-04-13 | Pre-processing DNA | Trimmomatic | |
+| 14-04-2026 | Pre-processing DNA | FastQC| |
+| 13-04-2026 | Genome Assembly | Flye | 15-04-2026 |
+|  | Genome Evaluation  | BUSCO | |
+|  | Assembly Evaluation | Quast |  |
+|  | Genome Polishing | Pilon | 21-04-2026 |
+|  | Genome Evaluation  | BUSCO | |
+|  | Assembly Evaluation | Quast |  |
+|  | Genome Masking | RepeatMasker | 24-04-2026 |
+|  | Pre-processing RNA | FastQC |  |
+|  | Pre-processing RNA | Trimmomatic |  |
+|  | Pre-processing RNA | FastQC |  |
+|  | Genome Annotation | Braker3 | 28-04-2026 |
+|  | RNA Mapping |  | 11-05-2026 |
+|  | Read Counting |  | 13-05-2026 |
+|  | DE analysis |  | 19-05-2026 |
+|  | HiC-scaffolding |  |  |
+|  | Wiki |  | 22-05-2026 |
+|  | Project Presentation |  | 26-05-2026 |
+
+
+
+

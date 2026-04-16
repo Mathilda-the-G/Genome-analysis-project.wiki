@@ -1,5 +1,5 @@
 # Aim of the Project
-The aim of the project is to perform a DNA assembly, structural and functional annotation, differential expression analysis, and evaluations on chromosome 3 on the species N. japonicum. After all previous steps are performed the questions regarding which genes and proteins are expressed on chromosom 3 of N. japonicum, as well as which proteins are under- or over expressed will be answered.
+The aim of the project is to perform a DNA assembly, structural and functional annotation, differential expression analysis, and evaluations on chromosome 3 on the species N. japonicum which is about 16Mbp. After all previous steps are performed the questions regarding which genes and proteins are expressed on chromosom 3 of N. japonicum, as well as which proteins are under- or over expressed will be answered.
 
 # Workflow
 <p align="center">

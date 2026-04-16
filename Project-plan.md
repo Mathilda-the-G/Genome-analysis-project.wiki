@@ -3,7 +3,7 @@ The aim of the project is to perform a DNA assembly, structural and functional a
 
 # Workflow
 <p align="center">
-<img width="3542" height="3418" alt="Genome Analysis(5)" src="https://github.com/user-attachments/assets/716685dd-d6b4-45bc-ba64-386650e31847" />
+<img width="600" height="600" alt="Genome Analysis(5)" src="https://github.com/user-attachments/assets/716685dd-d6b4-45bc-ba64-386650e31847" />
 </p>
 
 # Pre-processing

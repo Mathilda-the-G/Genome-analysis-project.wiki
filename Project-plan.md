@@ -79,17 +79,19 @@ The extra analysis which will be performed is HiC-scaffolding assembly using Yah
 | 10-04-13 | Pre-processing DNA | Trimmomatic | 11-04-2026 | 15-04-2026 |
 | 14-04-2026 | Pre-processing DNA | FastQC| 12-04-2026 | 15-04-2026 |
 | 13-04-2026 | Genome Assembly | Flye | 13-04-2026 | 15-04-2026 |
-|  | RNA Mapping  | BWA| 16-04-2026 | 21-04-2026 |
+| 16-04-2026 | Mapping short reads to assembly  | BWA | 16-04-2026 | 21-04-2026 |
 |  | Genome Polishing | Pilon | 17-04-2026 | 21-04-2026 |
+|  | Genome Masking | RepeatMasker | 22-04-2026 | 24-04-2026 |
+|  | Genome Evaluation  | BUSCO | 19-04-2026 | 24-04-2026 |
+|  | Assembly Evaluation | Quast | 20-04-2026 | 24-04-2026 |
+|  | Genome Annotation | EggNOGmapper| 28-04-2026 | 13-05-2026 |
 |  | Pre-processing RNA | FastQC | 17-04-2026 | 28-04-2026 |
 |  | Pre-processing RNA | Trimmomatic | 18-04-2026 | 28-04-2026 |
 |  | Pre-processing RNA | FastQC | 19-04-2026 | 28-04-2026 |
-|  | Genome Evaluation  | BUSCO | 19-04-2026 | 24-04-2026 |
-|  | Assembly Evaluation | Quast | 20-04-2026 | 24-04-2026 |
-|  | Genome Masking | RepeatMasker | 22-04-2026 | 24-04-2026 |
-|  | Genome Annotation | Braker3 | 23-04-2026 | 28-04-2026 |
-|  | Read Counting |  | 24-04-2026 | 13-05-2026 |
-|  | DE analysis | DESeq2 | 26-04-2026 | 19-05-2026 |
-|  | HiC-scaffolding |  | 04-05-2026 | (Extra analysis) |
-|  | Wiki |  | | 22-05-2026 |
-|  | Project Presentation |  | | 26-05-2026 |
+|  | Genome Annotation | Braker3 | 28-04-2026 | 13-05-2026 |
+|  | RNA mapping  | STAR | 28-04-2026 | 11-05-2026 |
+|  | Read Counting | 02-05-2016 | 24-04-2026 | 13-05-2026 |
+|  | DE analysis | DESeq2 | 04-05-2026 | 19-05-2026 |
+|  | HiC-scaffolding | Yahs | 06-05-2026 | 22-05-2026 (Extra analysis) |
+|  | Wiki | GitHub |15-05-2026 | 22-05-2026 |
+|  | Project Presentation |  | 23-05-2026 | 26-05-2026 |

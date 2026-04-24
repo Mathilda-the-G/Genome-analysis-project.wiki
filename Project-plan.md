@@ -3,7 +3,7 @@ The aim of the project is to perform a DNA assembly, structural and functional a
 
 # Workflow
 <p align="center">
-<img width="600" height="600" alt="Genome Analysis(6)" src="https://github.com/user-attachments/assets/cd86d476-044f-435d-9392-fb0db0b6cd54" />
+<img width="600" height="600" alt="Genome Analysis" src="https://github.com/user-attachments/assets/538d2f1a-14ff-4ea3-8db8-662cc9e7a718" />
 </p>
 
 # Pre-processing
@@ -88,10 +88,10 @@ The extra analysis which will be performed is HiC-scaffolding assembly using Yah
 | 24-04-2026 | Pre-processing RNA | FastQC | 23-04-2026 | 28-04-2026 |
 | 24-04-2026 | Pre-processing RNA | Trimmomatic | 23-04-2026 | 28-04-2026 |
 | 24-04-2026 | Pre-processing RNA | FastQC | 23-04-2026 | 28-04-2026 |
-| 24-04-2026 | Genome Annotation | EggNOGmapper| 24-04-2026 | 13-05-2026 |
-|  | Genome Annotation | Braker3 | 28-04-2026 | 13-05-2026 |
-|  | RNA mapping  | STAR | 28-04-2026 | 11-05-2026 |
-|  | Read Counting | 02-05-2016 | 24-04-2026 | 13-05-2026 |
+| 24-04-2026 | RNA mapping  | STAR | 24-04-2026 | 16-05-2026 |
+|  | Genome Annotation | Braker3 | 25-04-2026 | 13-05-2026 |
+| | Genome Annotation | EggNOGmapper| 26-04-2026 | 13-05-2026 |
+|  | Read Counting | 02-05-2016 | 27-04-2026 | 13-05-2026 |
 |  | DE analysis | DESeq2 | 04-05-2026 | 19-05-2026 |
 |  | HiC-scaffolding | Yahs | 06-05-2026 | 22-05-2026 (Extra analysis) |
 |  | Wiki | GitHub |15-05-2026 | 22-05-2026 |

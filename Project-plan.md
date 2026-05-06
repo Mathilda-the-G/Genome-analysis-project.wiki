@@ -88,8 +88,8 @@ The extra analysis which will be performed is HiC-scaffolding assembly using Yah
 | 24-04-2026 | Pre-processing RNA | FastQC | 23-04-2026 | 28-04-2026 |
 | 24-04-2026 | Pre-processing RNA | Trimmomatic | 23-04-2026 | 28-04-2026 |
 | 24-04-2026 | Pre-processing RNA | FastQC | 23-04-2026 | 28-04-2026 |
-| 24-04-2026 | RNA mapping  | STAR | 24-04-2026 | 16-05-2026 |
-|  | Genome Annotation | Braker3 | 25-04-2026 | 13-05-2026 |
+| 04-05-2026 | RNA mapping  | HISAT2| 24-04-2026 | 16-05-2026 |
+| 05-05-2026 | Genome Annotation | Braker3 | 25-04-2026 | 13-05-2026 |
 | | Genome Annotation | EggNOGmapper| 26-04-2026 | 13-05-2026 |
 |  | Read Counting | 02-05-2016 | 27-04-2026 | 13-05-2026 |
 |  | DE analysis | DESeq2 | 04-05-2026 | 19-05-2026 |

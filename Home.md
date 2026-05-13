@@ -18,5 +18,10 @@ Something about the dataset
 |g1434|4.257347e-17|Downregulated|membrane protein|A lipid bilayer along with all the proteins and protein complexes embedded in it and attached to it|https://www.ebi.ac.uk/QuickGO/term/GO:0016020|
 |g1517|5.844599e-17|Downregulated||No apical meristem (NAM) protein|?|
 |g1893|5.899909e-17|Upregulated|?|?|?|
+|g1114|7.210957e-17|Downregulated|||
+|g1515|9.765293e-17|Upregulated||||
+|g1490|3.943186e-16|Upregulated|Pyruvate metabolism|Belongs to the pyruvate kinase family|https://www.genome.jp/dbget-bin/www_bget?osa00620|
+|g480|6.845389e-16|Upregulated||Belongs to the BI1 family||
+|g1712|1.884938e-15|Downregulated||Belongs to the ABC transporter superfamily. ABCG family. PDR (TC 3.A.1.205) subfamily||
 
 

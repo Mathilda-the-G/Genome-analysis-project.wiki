@@ -67,12 +67,23 @@ Something about the dataset
 ## Questions for grade 4
 ### Reads quality control
 1. How is the quality of your data?
+The quality of my data is good even before trimming the reads were of relativly good quality. However, after trimming the reads the overall quality improved especialy at the ends of the reads.
 
 2. What can generate the “fails” in FastQC that you observe in your data? Can these
 cause any problems during subsequent analyses?
+After trimming my RNA-reads I got the fails "Per base sequence content" and "Sequence duplication levels". These problems can...
 
 ### Reads preprocessing
 3. How many reads have been discarded after trimming?
+The number of reads that were discarded after the illumina reads were 242,919 and after trimming the RNA reads were...
+
+C1:21,684,383
+c2:
+c3:
+h1:22,254,075
+h2:
+h3:
+
 
 4. How can this affect your future analyses and results?
 

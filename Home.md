@@ -19,17 +19,17 @@ Something about the dataset
 |**A**|Nucleobase Transporter|Downregulation|
 |**B**|Transitional Endoplasmic Reticulum ATPase|Upregulated|
 |**C**|YGGT family according to EggNOGmapper|Upregulated|
-|**D**|EggNOGmapper did not find anything|Up|
-|**E**|Heat shock protein|Up|
-|**F**|YGGT family according to EggNOGmapper|Up|
-|**G**|Vasohibin according to EggNOGmapper|Up|
-|**H**|Membrane protein|Up|
-|**I**|No apical meristem (NAM) protein according to EggNOGmapper|Down|
-|**J**|EggNOGmapper did not find anything|Up|
-|**K**|EggNOGmapper did not find anything|Down|
-|**L**|EggNOGmapper did not find anything|Up|
-|**M**|Pyruvate metabolism|Up|
-|**N**|Belongs to the BI1 family according to EggNOGmapper|Up|
+|**D**|EggNOGmapper did not find anything|Upregulated|
+|**E**|Heat shock protein|Upregulated|
+|**F**|YGGT family according to EggNOGmapper|Upregulated|
+|**G**|Vasohibin according to EggNOGmapper|Upregulated|
+|**H**|Membrane protein|Upregulated|
+|**I**|No apical meristem (NAM) protein according to EggNOGmapper|Downregulated|
+|**J**|EggNOGmapper did not find anything|Upregulated|
+|**K**|EggNOGmapper did not find anything|Downregulated|
+|**L**|EggNOGmapper did not find anything|Upregulated|
+|**M**|Pyruvate metabolism|Upregulated|
+|**N**|Belongs to the BI1 family according to EggNOGmapper|Upregulated|
 |**O**|regulation of phenylpropanoid metabolic process|Downregulated|
 
 
@@ -57,6 +57,12 @@ Something about the dataset
 
 # Merqury (Extra Analysis)
 
+<img width="350" height="275" alt="merqury_result spectra-asm fl" src="https://github.com/user-attachments/assets/3b937339-43e7-4ab0-9cf8-3fe6e7869769" />
+<img width="350" height="275" alt="merqury_result pilon spectra-cn st" src="https://github.com/user-attachments/assets/bf434d24-0919-4d5a-8b4c-4f55263ae1f4" />
+<img width="350" height="275" alt="merqury_result pilon spectra-cn ln" src="https://github.com/user-attachments/assets/7337af82-d89c-4e78-acda-3968359ff707" />
+<img width="350" height="275" alt="merqury_result spectra-asm st" src="https://github.com/user-attachments/assets/4eec6468-f980-4ccc-a586-ff7fbf523f67" />
+<img width="350" height="275" alt="merqury_result pilon spectra-cn fl" src="https://github.com/user-attachments/assets/e8d00157-03ef-4da8-b7d8-b79b7778f2e6" />
+<img width="350" height="275" alt="merqury_result spectra-asm ln" src="https://github.com/user-attachments/assets/1ac0eb51-a68e-4c8c-bb17-eba6506cea44" />
 
 ## Questions for grade 4
 ### Reads quality control

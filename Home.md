@@ -1,8 +1,79 @@
 # Introduction
 write a nice introduction here
 
-# Dataset 
-Something about the dataset
+<img width="500" height="500" alt="Genome Analysis(1)" src="https://github.com/user-attachments/assets/d64cf298-4460-4787-98dd-798db4c365e1" />
+
+
+
+# Methods
+## DNA pre-processing
+### FastQC for DNA Reads
+FastQC was used to determine the quality of the DNA reads and the results were overall okay before trimming, with somewhat worse quality at the ends of the reads:
+<img width="400" height="400" alt="bild" src="https://github.com/user-attachments/assets/610ba09a-129a-48cc-8ec6-45711b3800e4" />
+<img width="400" height="400" alt="bild" src="https://github.com/user-attachments/assets/b7a99047-0243-4f88-a25d-c5c04591e8d9" />
+
+### Trimmomatic for DNA Reads
+Trimmomatic was used tro trim the reads of the worse quality parts and trim away adapters. Trimmomatic was used with the pair-end mode with both unpaired and paired ends. The number of reads which were cut away were 242,919.
+
+### FastQC for DNA Reads Again
+After trimming FastQC was used again to control the quality after trimming. The results were a little better, since the parts at the ends with were of lesser quality had been trimed:
+<img width="400" height="400" alt="bild" src="https://github.com/user-attachments/assets/e7162715-ff97-4314-9e0b-1ada3df3b2b4" />
+<img width="400" height="400" alt="bild" src="https://github.com/user-attachments/assets/50dee6cf-ee63-4e96-9f7f-46bcb6b47c54" />
+
+## Genome Assembly
+### Flye
+Flye was used to assemble the Nanopore long reads and the special parameter which had to be used for the slurm was´--nano-raw´.
+
+### BWA-mem2
+After the Nanopore long reads were assembled the trimmed Illumina short reads were mapped to the assembly using BWA. Because of problems with CPU hours this was done by downloading BWA to my local computer and running it locally. To make this more effiecient pipeline were used to convert this to a sorted bam-file with an index.
+
+### Pilon
+Pilon was used to polish the mapped assembly. Pilon was also run on my local computer due to the problems with CPU hours on Uppmax.
+
+## Assembly Evaluation
+### BUSCO
+BUSCO was used to determine the quality of the assembly. When running BUSCO ´viridiplantae_odb10´ was used as the lineage, since it was used in the article. The overall busco score of the assembly was that 43 of 425 conserved genes were found on the assembled chromosome and that the assembly was made of 44 contigs.
+
+### QUAST
+QUAST 
+
+## RNA pre-processing
+### FastQC for RNA Reads
+
+### Trimmomatic for RNA Reads
+
+### FastQC for RNA Reads
+
+## RNA reads mapping
+### HISAT2
+
+## Aseembly evaluation
+### BUSCO
+
+### QUAST
+
+## Assembly Masking
+### Repeat Modeller
+
+### Repeat Masker
+
+## Assembly Annotation
+### BRAKER3
+
+### EggNOGmapper
+
+## RNA Mapping
+### HISAT2
+
+## Differential Expression Analysis
+### FeatureCounts
+
+### DESeq2
+
+## Extra Analysis
+### Merqury
+
+
 
 # Results
 ## Bandage Results

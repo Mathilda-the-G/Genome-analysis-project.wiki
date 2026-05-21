@@ -1,0 +1,11 @@
+## 2.4 Assembly Evaluation
+### 2.4.1 Bandage
+Bandage is a software which is used to visualize de novo assembly graphs. The image below was the resulting graph from the flye output:
+
+<img width="500" height="300" alt="bandage_results" src="https://github.com/user-attachments/assets/db06e5fb-20d8-4acc-9428-7bb51c0aa54c" />
+
+### 2.4.2 BUSCO
+BUSCO was used to determine the quality of the assembly. When running BUSCO ´viridiplantae_odb10´ was used as the lineage, since it was used in the article. The overall busco score of the assembly was that 43 of 425 conserved genes were found on the assembled chromosome and that the assembly was made of 44 contigs.
+
+### 2.4.3 QUAST
+QUAST is an assembly evaluation tool which calculated the N50 score of the assembly, which represents the shortest contig at 50% of the assembly length. QUAST calculated the N50 score to be 2874052 and the NGA50 score to be 2874052. The high N50 score is a sign of a great assembly and the NGA50 score is a sign of an assembly without missassemblies.

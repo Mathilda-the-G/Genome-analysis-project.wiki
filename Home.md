@@ -1,13 +1,13 @@
 # 1. Introduction
 write a nice introduction here
 
-# 2. Method
+# 2. Methods and Results
 ## 2.1 DNA pre-processing
 ### 2.1.1 FastQC for DNA Reads
 FastQC was used to determine the quality of the DNA reads and the results were overall okay before trimming, with somewhat worse quality at the ends of the reads:
 
-<img width="350" height="350" alt="bild" src="https://github.com/user-attachments/assets/610ba09a-129a-48cc-8ec6-45711b3800e4" />
-<img width="350" height="350" alt="bild" src="https://github.com/user-attachments/assets/b7a99047-0243-4f88-a25d-c5c04591e8d9" />
+<img width="300" height="300" alt="bild" src="https://github.com/user-attachments/assets/610ba09a-129a-48cc-8ec6-45711b3800e4" />
+<img width="300" height="300" alt="bild" src="https://github.com/user-attachments/assets/b7a99047-0243-4f88-a25d-c5c04591e8d9" />
 
 ### 2.1.2 Trimmomatic for DNA Reads
 Trimmomatic was used tro trim the reads of the worse quality parts and trim away adapters. Trimmomatic was used with the pair-end mode with both unpaired and paired ends. The number of reads which were cut away were 242,919.
@@ -16,9 +16,9 @@ Trimmomatic was used tro trim the reads of the worse quality parts and trim away
 After trimming FastQC was used again to control the quality after trimming. The results were a little better, since the parts at the ends with were of lesser quality had been trimed:
 
 
-<img width="350" height="350" alt="bild" src="https://github.com/user-attachments/assets/e7162715-ff97-4314-9e0b-1ada3df3b2b4" />
-<img width="350" height="350" alt="bild" src="https://github.com/user-attachments/assets/50dee6cf-ee63-4e96-9f7f-46bcb6b47c54" />
-
+<img width="300" height="300" alt="bild" src="https://github.com/user-attachments/assets/e7162715-ff97-4314-9e0b-1ada3df3b2b4" />
+<img width="300" height="300" alt="bild" src="https://github.com/user-attachments/assets/50dee6cf-ee63-4e96-9f7f-46bcb6b47c54" />
+***
 ## 2.3 Genome Assembly
 ### 2.3.1 Flye
 Flye was used to assemble the Nanopore long reads and the special parameter which had to be used for the slurm was´--nano-raw´.
@@ -28,7 +28,7 @@ After the Nanopore long reads were assembled the trimmed Illumina short reads we
 
 ### 2.3.3 Pilon
 Pilon was used to polish the mapped assembly. Pilon was also run on my local computer due to the problems with CPU hours on Uppmax.
-
+***
 ## 2.4 Assembly Evaluation
 ### 2.4.1 Bandage
 Bandage is a software which is used to visualize de novo assembly graphs. The image below was the resulting graph from the flye output:
@@ -40,18 +40,18 @@ BUSCO was used to determine the quality of the assembly. When running BUSCO ´vi
 
 ### 2.4.3 QUAST
 QUAST is an assembly evaluation tool which calculated the N50 score of the assembly, which represents the shortest contig at 50% of the assembly length. QUAST calculated the N50 score to be 2874052 and the NGA50 score to be 2874052. The high N50 score is a sign of a great assembly and the NGA50 score is a sign of an assembly without missassemblies.
-
+***
 ## 2.5 RNA pre-processing
 ### 2.5.1 FastQC for RNA Reads
 #### 2.5.1.1 Control
-<img width="350" height="350" alt="bild" src="https://github.com/user-attachments/assets/8a5fd933-0a04-4b4f-b6a6-b891693708a4" />
-<img width="350" height="350" alt="bild" src="https://github.com/user-attachments/assets/3b32746e-cb39-4eb4-a485-4937a08cdd87" />
-<img width="350" height="350" alt="bild" src="https://github.com/user-attachments/assets/d1d76987-425d-481b-a628-3256293cb2a9" />
+<img width="300" height="300" alt="bild" src="https://github.com/user-attachments/assets/8a5fd933-0a04-4b4f-b6a6-b891693708a4" />
+<img width="300" height="300" alt="bild" src="https://github.com/user-attachments/assets/3b32746e-cb39-4eb4-a485-4937a08cdd87" />
+<img width="300" height="300" alt="bild" src="https://github.com/user-attachments/assets/d1d76987-425d-481b-a628-3256293cb2a9" />
 
 #### 2.5.1.2 Heat Treated
-<img width="350" height="350" alt="bild" src="https://github.com/user-attachments/assets/3ed955ae-ecab-4d53-992b-1b6f9562fdb0" />
-<img width="350" height="350" alt="bild" src="https://github.com/user-attachments/assets/9475f5f5-7c5c-461b-9ff2-27e28504b908" />
-<img width="350" height="350" alt="bild" src="https://github.com/user-attachments/assets/6592b04b-02a0-4e3d-817a-74e0e5e84c02" />
+<img width="300" height="300" alt="bild" src="https://github.com/user-attachments/assets/3ed955ae-ecab-4d53-992b-1b6f9562fdb0" />
+<img width="300" height="300" alt="bild" src="https://github.com/user-attachments/assets/9475f5f5-7c5c-461b-9ff2-27e28504b908" />
+<img width="300" height="300" alt="bild" src="https://github.com/user-attachments/assets/6592b04b-02a0-4e3d-817a-74e0e5e84c02" />
 
 ### 2.5.2 Trimmomatic for RNA Reads
 #### 2.5.2.1 Control
@@ -75,15 +75,15 @@ Heat Treated 3: $22,229,513 - 21,840,506 = 389,007$
 
 ### 2.5.3 FastQC for RNA Reads
 #### 2.5.3.1 Control
-<img width="350" height="350" alt="bild" src="https://github.com/user-attachments/assets/7884ce1b-7c20-41f8-ae89-cb3cca2ba695" />
-<img width="350" height="350" alt="bild" src="https://github.com/user-attachments/assets/2c91db3b-2dd9-4b2b-b78a-4f2212f35469" />
-<img width="350" height="350" alt="bild" src="https://github.com/user-attachments/assets/a32b8ce4-ba69-44ca-8c56-1614a8a36178" />
+<img width="300" height="300" alt="bild" src="https://github.com/user-attachments/assets/7884ce1b-7c20-41f8-ae89-cb3cca2ba695" />
+<img width="300" height="300" alt="bild" src="https://github.com/user-attachments/assets/2c91db3b-2dd9-4b2b-b78a-4f2212f35469" />
+<img width="300" height="300" alt="bild" src="https://github.com/user-attachments/assets/a32b8ce4-ba69-44ca-8c56-1614a8a36178" />
 
 #### 2.5.3.2 Heat treated
-<img width="350" height="350" alt="bild" src="https://github.com/user-attachments/assets/b836d691-3ee6-4eb3-b6b4-e983dbd2f4c6" />
-<img width="350" height="350" alt="bild" src="https://github.com/user-attachments/assets/7566b3d4-9814-43a1-b9a8-204209810237" />
-<img width="350" height="350" alt="bild" src="https://github.com/user-attachments/assets/325418e0-5147-4e11-bdad-c4f3335f6e76" />
-
+<img width="300" height="300" alt="bild" src="https://github.com/user-attachments/assets/b836d691-3ee6-4eb3-b6b4-e983dbd2f4c6" />
+<img width="300" height="300" alt="bild" src="https://github.com/user-attachments/assets/7566b3d4-9814-43a1-b9a8-204209810237" />
+<img width="300" height="300" alt="bild" src="https://github.com/user-attachments/assets/325418e0-5147-4e11-bdad-c4f3335f6e76" />
+***
 ## 2.6 Assembly Masking
 ### 2.6.1 RepeatModeler
 RepeatModeler was used to create a database for RepeatMasker using the polished genome from pilon.
@@ -93,14 +93,14 @@ Repeat masker was used to mask the genome of repeatative sequences which are dif
 ## 2.7 RNA reads mapping
 ### 2.7.1 HISAT2
 HISAT2 was used to align the RNA reads to the assembled genome. The mapping was done in order to map the RNA reads to exon sequences in the genome assembly to ease the identification of genes in the chromosome.
-
+***
 ## 2.8 Assembly Annotation
 ### 2.8.1 BRAKER3
 BRAKER3 is a software which was used for structural annotation of the genome, meaning the identification of introns, exons and such in the assembled genome.
 
 ### 2.8.2 EggNOGmapper
 EhhNOGmapper is a functional annotation softwares and annotates the identified genes in the genome based on the .aa and .gtf files from BRAKER3.
-
+***
 ## 2.9 Differential Expression Analysis
 ### 2.9.1 FeatureCounts
 FeatureCounts is a program which counts exons or reads which maps to a specific part to different features. The result from FeatureCounts were that the majority of the reads from hisat2 were not assigned to a specific part of the genome. Because the RNA reads comes from the whole genome and only one chromosome were assembled, the unassigned reads are not something to worry about.
@@ -135,16 +135,19 @@ The Vulcano plot above shows the 15 most significant genes and the table below s
 
 # 3. Discussion and Conclussion
 
+
+***
+
 # 4. Extra Analysis
 
 ## 4.1 Merqury
 
-<img width="350" height="275" alt="merqury_result spectra-asm fl" src="https://github.com/user-attachments/assets/3b937339-43e7-4ab0-9cf8-3fe6e7869769" />
-<img width="350" height="275" alt="merqury_result pilon spectra-cn st" src="https://github.com/user-attachments/assets/bf434d24-0919-4d5a-8b4c-4f55263ae1f4" />
-<img width="350" height="275" alt="merqury_result pilon spectra-cn ln" src="https://github.com/user-attachments/assets/7337af82-d89c-4e78-acda-3968359ff707" />
-<img width="350" height="275" alt="merqury_result spectra-asm st" src="https://github.com/user-attachments/assets/4eec6468-f980-4ccc-a586-ff7fbf523f67" />
-<img width="350" height="275" alt="merqury_result pilon spectra-cn fl" src="https://github.com/user-attachments/assets/e8d00157-03ef-4da8-b7d8-b79b7778f2e6" />
-<img width="350" height="275" alt="merqury_result spectra-asm ln" src="https://github.com/user-attachments/assets/1ac0eb51-a68e-4c8c-bb17-eba6506cea44" />
+<img width="300" height="200" alt="merqury_result spectra-asm fl" src="https://github.com/user-attachments/assets/3b937339-43e7-4ab0-9cf8-3fe6e7869769" />
+<img width="300" height="200" alt="merqury_result pilon spectra-cn st" src="https://github.com/user-attachments/assets/bf434d24-0919-4d5a-8b4c-4f55263ae1f4" />
+<img width="300" height="200" alt="merqury_result pilon spectra-cn ln" src="https://github.com/user-attachments/assets/7337af82-d89c-4e78-acda-3968359ff707" />
+<img width="300" height="200" alt="merqury_result spectra-asm st" src="https://github.com/user-attachments/assets/4eec6468-f980-4ccc-a586-ff7fbf523f67" />
+<img width="300" height="200" alt="merqury_result pilon spectra-cn fl" src="https://github.com/user-attachments/assets/e8d00157-03ef-4da8-b7d8-b79b7778f2e6" />
+<img width="300" height="200" alt="merqury_result spectra-asm ln" src="https://github.com/user-attachments/assets/1ac0eb51-a68e-4c8c-bb17-eba6506cea44" />
 
 ## 4.2 Questions for grade 4
 ### 4.2.1 Reads quality control

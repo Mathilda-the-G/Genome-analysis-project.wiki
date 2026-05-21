@@ -2,13 +2,6 @@
 write a nice introduction here
 
 # 2. Methods and Results
-## 2.8 Assembly Annotation
-### 2.8.1 BRAKER3
-BRAKER3 is a software which was used for structural annotation of the genome, meaning the identification of introns, exons and such in the assembled genome.
-
-### 2.8.2 EggNOGmapper
-EhhNOGmapper is a functional annotation softwares and annotates the identified genes in the genome based on the .aa and .gtf files from BRAKER3.
-***
 ## 2.9 Differential Expression Analysis
 ### 2.9.1 FeatureCounts
 FeatureCounts is a program which counts exons or reads which maps to a specific part to different features. The result from FeatureCounts were that the majority of the reads from hisat2 were not assigned to a specific part of the genome. Because the RNA reads comes from the whole genome and only one chromosome were assembled, the unassigned reads are not something to worry about.

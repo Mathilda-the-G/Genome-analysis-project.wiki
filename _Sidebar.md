@@ -1,5 +1,5 @@
 # Contents
-- [[Introduction]]
+- [[Home]]
 - Methods and Results
   - [[DNA Reads Pre-Processing]]
   - [[Genome Assembly]]

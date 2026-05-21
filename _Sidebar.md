@@ -1,6 +1,6 @@
 # Contents
 - [[Introduction]]
-- [[Methods and Results]]
+- Methods and Results
   - [[DNA Reads Pre-Processing]]
   - [[Genome Assembly]]
   - [[Assembly Evaluation]]
@@ -9,6 +9,6 @@
   - [[Assembly Annotation]]
   - [[Differential Expression Analysis]]
 - [[Discussion and Conclusion]]
-- [[Extra Analysis]]
+- Extra Analysis
   - [[Merqury]]
   - [[Grade 4 Questions]]

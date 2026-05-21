@@ -5,6 +5,7 @@
   - [[Genome Assembly]]
   - [[Assembly Evaluation]]
   - [[RNA Reads Pre-Processing]]
+  - [[Assembly Masking]]
   - [[RNA Mapping]]
   - [[Assembly Annotation]]
   - [[Differential Expression Analysis]]

@@ -1,4 +1,16 @@
 # Contents
 
 - [[Home]]
-- [[Introduction]]
+    - [[Introduction]]
+    - [[Methods and Results]]
+      - [[DNA Reads Pre-Processing]]
+      - [[Genome Assembly]]
+      - [[Assembly Evaluation]]
+      - [[RNA Reads Pre-Processing]]
+      - [[RNA Mapping]]
+      - [[Assembly Annotation]]
+      - [[Differential Expression Analysis]]
+    - [[Discussion and Conclusion]]
+    - [[Extra Analysis]]
+      - [[Merqury]]
+      - [[Grade 4 Questions]]

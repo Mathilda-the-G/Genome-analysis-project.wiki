@@ -35,38 +35,36 @@ Genome-analysis-project/
 │   │   │   ├── DNA_1/
 │   │   │   ├── DNA_2/
 │   │   │   ├── RNA_1/
-│   │   │   ├── RNA_2/
-│   │   │   └── log_files/
+│   │   │   └── RNA_2/
+│   │   │  
 │   │   │
 │   │   └── trimmomatic/
-│   │       ├── DNA_1/
-│   │       ├── RNA_1/
-│   │       └── log_files/
+│   │       ├── DNA/
+│   │       └── RNA/
+│   │    
 │   │
 │   ├── assembly/
 │   │   ├── flye/
-│   │   │   └── log_files/
+│   │   │  
 │   |   ├── bwa/
-│   |   │   └── log_files/
+│   |   │  
 │   │   ├── pilon/
-│   │   │   └── log_files/
+│   │   │  
 │   │   ├── busco/
-│   │   │   └── log_files/
+│   │   │ 
 │   │   ├── quast/
-│   │   │   └── log_files/
+│   │   │   
 │   │   ├── repeatmasker/
-│   │   │   └── log_files/
+│   │   │  
 │   │   ├── braker3/
-│   │   │   └── log_files/
+│   │   │   
+│   │   ├── hisat2/
+│   │   │
 │   │   └── eggnogmapper/
-│   │       └── log_files/
+│   │    
 │   │
 │   └── de_analysis/
-│       ├── star/
-│       │   └── log_files/
-│       ├── readcounts/
-│       └── deseq2/
-│           └── log_files/
+│       └── readcounts/
 ```
 # Extra Analysis
 The extra analysis which will be performed is HiC-scaffolding assembly using Yahs and is expected to take ~1 h. This step is performed after all of the basic analyses and will use the improved assembly as input.
@@ -94,5 +92,5 @@ The extra analysis which will be performed is HiC-scaffolding assembly using Yah
 | 08-05-2026 | Read Counting | HTSEQ | 27-04-2026 | 13-05-2026 |
 | 11-05-2026 | DE analysis | DESeq2 | 04-05-2026 | 19-05-2026 |
 | 18-05-2026 | K-mer countinh | merqury | 06-05-2026 | 22-05-2026 (Extra analysis) |
-|  | Wiki | GitHub |15-05-2026 | 22-05-2026 |
-|  | Project Presentation |  | 23-05-2026 | 26-05-2026 |
+| 22-05-2026 | Wiki | GitHub |15-05-2026 | 22-05-2026 |
+| 26-05-2026 | Project Presentation |  | 23-05-2026 | 26-05-2026 |

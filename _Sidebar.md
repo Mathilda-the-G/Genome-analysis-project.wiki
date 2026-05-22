@@ -11,6 +11,3 @@
   - [[Assembly Annotation]]
   - [[Differential Expression Analysis]]
 - [[Discussion and Conclusion]]
-- Extra Analysis
-  - [[Merqury]]
-  - [[Grade 4 Questions]]

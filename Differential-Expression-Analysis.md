@@ -2,6 +2,28 @@
 ### 2.9.1 FeatureCounts
 FeatureCounts is a program which counts exons or reads which maps to a specific part to different features. The result from FeatureCounts were that the majority of the reads from hisat2 were not assigned to a specific part of the genome. Because the RNA reads comes from the whole genome and only one chromosome were assembled, the unassigned reads are not something to worry about.
 
+<div align="center">
+<p><em>
+Table 1. A table conatining the the results from FeatureCounts
+</em></p>
+| Status | Control 1 | Control 2 | Control 3 | Heat Treated 1 | Heat Treated 2 | Heat Treated 3 |
+|---|---:|---:|---:|---:|---:|---:|
+| Assigned | 1801033 | 1618405 | 1698764 | 2900502 | 1629677 | 1819003 |
+| Unassigned_Unmapped | 19115874 | 19602447 | 20411205 | 35277376 | 19256842 | 19666258 |
+| Unassigned_Read_Type | 0 | 0 | 0 | 0 | 0 | 0 |
+| Unassigned_Singleton | 0 | 0 | 0 | 0 | 0 | 0 |
+| Unassigned_MappingQuality | 0 | 0 | 0 | 0 | 0 | 0 |
+| Unassigned_Chimera | 0 | 0 | 0 | 0 | 0 | 0 |
+| Unassigned_FragmentLength | 0 | 0 | 0 | 0 | 0 | 0 |
+| Unassigned_Duplicate | 0 | 0 | 0 | 0 | 0 | 0 |
+| Unassigned_MultiMapping | 446777 | 381540 | 387084 | 772197 | 394745 | 372505 |
+| Unassigned_Secondary | 0 | 0 | 0 | 0 | 0 | 0 |
+| Unassigned_NonSplit | 0 | 0 | 0 | 0 | 0 | 0 |
+| Unassigned_NoFeatures | 155254 | 188287 | 159477 | 3916596 | 142045 | 185245 |
+| Unassigned_Overlapping_Length | 0 | 0 | 0 | 0 | 0 | 0 |
+| Unassigned_Ambiguity | 27697 | 26458 | 26499 | 53318 | 24901 | 28059 |
+</div>
+
 ### 2.9.2 DESeq2
 #### 2.9.2.1 The Samples
 
@@ -29,7 +51,7 @@ The Vulcano plot below, in figure 9, shows the 15 most significant genes and the
 
 <div align="center">
 <p><em>
-Table 1. A table conatining the the labels of the most significant proteins, their annotation from EggNOGmapper, and their regulation.
+Table 2. A table conatining the the labels of the most significant proteins, their annotation from EggNOGmapper, and their regulation.
 </em></p>
 
 |Label|Information About Protein|Regulation|

@@ -3,7 +3,7 @@
 Bandage is a software which is used to visualize de novo assembly graphs. The image below shows the visualized assembly from flye, which was not polished. The image is rather contingous with some loops and a pair of longer contigs were not assembled togheter with the rest, the other contigs are really small.
 See Figure 3 for the resulting image from bandage.
 <p align="center">
-  <img width="330" height="330" alt="Image 3"
+  <img width="500" height="330" alt="Image 3"
        src="https://github.com/user-attachments/assets/db06e5fb-20d8-4acc-9428-7bb51c0aa54c" />
   <br>
   <em>

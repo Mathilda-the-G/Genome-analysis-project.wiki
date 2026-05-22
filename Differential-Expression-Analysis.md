@@ -5,9 +5,10 @@ FeatureCounts is a program which counts exons or reads which maps to a specific 
 <div align="center">
 <p><em>
 Table 1. A table conatining the the results from FeatureCounts
-</em></p>
-| Status | Control 1 | Control 2 | Control 3 | Heat Treated 1 | Heat Treated 2 | Heat Treated 3 |
-|---|---:|---:|---:|---:|---:|---:|
+
+
+|Status|Control 1|Control 2|Control 3|Heat Treated 1|Heat Treated 2|Heat Treated 3|
+|---|---|---|---|---|---|---|
 | Assigned | 1801033 | 1618405 | 1698764 | 2900502 | 1629677 | 1819003 |
 | Unassigned_Unmapped | 19115874 | 19602447 | 20411205 | 35277376 | 19256842 | 19666258 |
 | Unassigned_Read_Type | 0 | 0 | 0 | 0 | 0 | 0 |

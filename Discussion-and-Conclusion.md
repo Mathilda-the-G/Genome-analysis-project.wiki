@@ -1,36 +1,12 @@
 # Discussion
-When doing the DNA reads pre-processing the results looks overall better after trimming, than before. Things that were noted were that the last parts of the reads which were of worse quality were the parts which improved the most after trimming.
-After assemblying the ONT long reads with flye the results were visualized with bandage, see the tab [[Figure 3]]
-
-- Flye
-
-- BWA
-
-- Pilon
-
-- RNA pre-processing
-
-- Hisat2
-
-- RepeatModeler
-- RepeatMasker
-
-- BRAKER3
-
-- EggNOGmapper
-
-- FeatureCounts
-
-- DESeq2
-
-- DE analysis
-
-***
 Chromosome 3 of the moss Niphotrichum japonicum got assembled, evaluated, and annotated. From these steps a differential analysis could be done using RNA-seq and gaining knowledge on which genes were upregulated and downregulated during heat stress compared to when not exposed to stress.
+
+Notable things to discuss was the pre-processing of the RNA reads. When running fastQC again a notable thing was that the quality of the reads looked very similar except that the ends had more of a sharper dip down than before, but which lead to a greater increase in quality at the ends. Another notable thing is at first glance the number of conserved sequences found in the assembly by BUSCO is quite low, being at around 10%. But in the context of this only being one of the 14 chromosomes then the value starts to make sense. BUSCO also detected 44 contigs in the assembly, which indicates that the contigs are relativly small. Other notable things was the scores from QUAST. QUAST determined the assembly to have a N50 score of 2,874,052, which means that the assembly is of high quality. The NGA50 score was 2,874,052 which also indicates that the genome is of high quality. Despite the good assembly evaluation, something must have gone wrong on the way because after performing eggNOGmapper and looking through the hits, many of the genes no annotation at all. This makes me believe that something must have gone wrong with BRAKER3 since that was the main input to eggNOGmapper
 
 From the differential expression analysis-section one can read that the top 5 most significant proteins are: nucleobase transporter, Transitional Endoplasmic Reticulum ATPase, YGGT family according to EggNOGmapper, EggNOGmapper did not find anything, and Heat shock protein. Out of the most significant proteins only 6 had matched on Gene Ontology (GO) or KEGG, and the rest has some annotation but no matches for GO or KEGG. 
 The most significant differentially expressed proteins are linked to either the membrane or stress responses (de Koning & Diallinas 2000, Kadowaki et al. 2015, Hu et al. 2022). It is expected that stress response is upregulated and highly significant when the moss is exposed to heat since heat tends to denature proteins and regulating and maintaining the inner temprature of the cells are therefore vital (Blanco & Blanco 2017).
 
+### Future Work
 Future work would include taking a look at the structural annotation from BRAKER3 since the output from BRAKER3 is the input to EggNOGmapper. This is because the functional annotation left many genes blank or unidentifiable. Another option would be to use BLAST to identified all these sequences and determine if there is any information for the sequence using homologs or relativly close model organism.
 
 # Conclusion

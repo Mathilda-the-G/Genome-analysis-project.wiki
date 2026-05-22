@@ -1,6 +1,6 @@
 ## 2.1 DNA pre-processing
 ### 2.1.1 FastQC for DNA Reads
-FastQC was used to determine the quality of the DNA reads and the results were overall okay before trimming, with somewhat worse quality at the ends of the reads:
+FastQC is a software which determines the quality for a sequence and summarize it in a number of different ways. FastQC was used to determine the quality of the DNA reads and the results were overall okay before trimming, with somewhat worse quality at the ends of the reads:
 
 <img width="300" height="300" alt="bild" src="https://github.com/user-attachments/assets/610ba09a-129a-48cc-8ec6-45711b3800e4" />
 <img width="300" height="300" alt="bild" src="https://github.com/user-attachments/assets/b7a99047-0243-4f88-a25d-c5c04591e8d9" />

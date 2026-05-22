@@ -5,7 +5,12 @@ BRAKER3 is a automated structural annotation software which can be used with RNA
 ### 2.8.2 EggNOGmapper
 EggNOGmapper is a functional annotation softwares and annotates the identified genes in the given genome. EggNOGmapper found 1908 proteins based on the .aa and .gtf files from BRAKER3. From the 1908 annotated proteins 43 were classified as unknown, and 112 were not annotated at all even though they were detected as a hypothetical protein.
 
+<div align="center">
+<p><em>
+Table XXX. A table conatining results from eggNOGmapper
+
 ||Total Number of Hits|Percentage of all hits|
 |---|---|---|
 |genes with GO-terms|755|39.6%|
 |genes with ko-terms|967|50.7%|
+</div>

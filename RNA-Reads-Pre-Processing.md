@@ -14,7 +14,7 @@ FastQC is a software which determines the quality for a sequence and summarize i
        src="https://github.com/user-attachments/assets/d1d76987-425d-481b-a628-3256293cb2a9" />
   <br>
   <em>
-    Figure 3. The results from the per base sequencequality from FastQC the leftmost image is Contol_1_reverse, followed by Control_2_reverse, and the righmost image is the Control_3_reverse.
+    Figure 4. The results from the per base sequencequality from FastQC the leftmost image is Contol_1_reverse, followed by Control_2_reverse, and the righmost image is the Control_3_reverse.
   </em>
 </p>
 
@@ -29,7 +29,7 @@ FastQC is a software which determines the quality for a sequence and summarize i
        src="https://github.com/user-attachments/assets/6592b04b-02a0-4e3d-817a-74e0e5e84c02" />
   <br>
   <em>
-    Figure 4. The results from the per base sequencequality from FastQC the leftmost image is Heat_treated_1_reverse, followed by Heat_treated_2_reverse, and the righmost image is the Heat_treated_3_reverse.
+    Figure 5. The results from the per base sequencequality from FastQC the leftmost image is Heat_treated_1_reverse, followed by Heat_treated_2_reverse, and the righmost image is the Heat_treated_3_reverse.
   </em>
 </p>
 
@@ -66,7 +66,7 @@ Heat Treated 3: $22,229,513 - 21,840,506 = 389,007$
        src="https://github.com/user-attachments/assets/a32b8ce4-ba69-44ca-8c56-1614a8a36178" />
   <br>
   <em>
-    Figure 5. The results from the per base sequencequality from FastQC after trimmomatic. The leftmost image is Contol_1_reverse, followed by Control_2_reverse, and the righmost image is the Control_3_reverse.
+    Figure 6. The results from the per base sequencequality from FastQC after trimmomatic. The leftmost image is Contol_1_reverse, followed by Control_2_reverse, and the righmost image is the Control_3_reverse.
   </em>
 </p>
 
@@ -81,6 +81,6 @@ Heat Treated 3: $22,229,513 - 21,840,506 = 389,007$
        src="https://github.com/user-attachments/assets/325418e0-5147-4e11-bdad-c4f3335f6e76" />
   <br>
   <em>
-    Figure 6. The results from the per base sequencequality from FastQC after trimmomatic. The leftmost image is Heat_treated_1_reverse, followed by Heat_treated_2_reverse, and the righmost image is the Heat_treated_3_reverse.
+    Figure 7. The results from the per base sequencequality from FastQC after trimmomatic. The leftmost image is Heat_treated_1_reverse, followed by Heat_treated_2_reverse, and the righmost image is the Heat_treated_3_reverse.
   </em>
 </p>

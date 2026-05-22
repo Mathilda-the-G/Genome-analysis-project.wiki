@@ -1,10 +1,22 @@
 ## 2.5 RNA pre-processing
 ### 2.5.1 FastQC for RNA Reads
 #### 2.5.1.1 Control
-<img width="300" height="300" alt="bild" src="https://github.com/user-attachments/assets/8a5fd933-0a04-4b4f-b6a6-b891693708a4" />
-<img width="300" height="300" alt="bild" src="https://github.com/user-attachments/assets/3b32746e-cb39-4eb4-a485-4937a08cdd87" />
-<img width="300" height="300" alt="bild" src="https://github.com/user-attachments/assets/d1d76987-425d-481b-a628-3256293cb2a9" />
+<p align="center" style="white-space: nowrap;">
+  <img width="220" height="220" alt="Image 1"
+       src="https://github.com/user-attachments/assets/8a5fd933-0a04-4b4f-b6a6-b891693708a4" />
 
+  <img width="220" height="220" alt="Image 2"
+       src="https://github.com/user-attachments/assets/3b32746e-cb39-4eb4-a485-4937a08cdd87" />
+
+  <img width="220" height="220" alt="Image 3"
+       src="https://github.com/user-attachments/assets/d1d76987-425d-481b-a628-3256293cb2a9" />
+
+  <br>
+
+  <em>
+    Figure 1. Caption for the three images shown side by side.
+  </em>
+</p>
 #### 2.5.1.2 Heat Treated
 <img width="300" height="300" alt="bild" src="https://github.com/user-attachments/assets/3ed955ae-ecab-4d53-992b-1b6f9562fdb0" />
 <img width="300" height="300" alt="bild" src="https://github.com/user-attachments/assets/9475f5f5-7c5c-461b-9ff2-27e28504b908" />

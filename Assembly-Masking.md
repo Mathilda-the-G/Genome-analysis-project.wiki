@@ -5,7 +5,7 @@ RepeatMasker was used to mask the genome of repeatative sequences which are diff
 
 <div align="center">
 <p><em>
-Table 5. A table from the RepeatMasker results.
+Table 4. A table from the RepeatMasker results.
 
 | Metric | Value |
 |---|---|
@@ -20,7 +20,7 @@ Table 5. A table from the RepeatMasker results.
 
 <div align="center">
 <p><em>
-Table 6. Another table from the RepeatMasker results.
+Table 5. Another table from the RepeatMasker results.
 
 | Repeat Class | Number of Elements | Occupied Length (bp) | Percentage of Genome |
 |---|---:|---:|---:|

@@ -1,6 +1,6 @@
 ## 2.8 Assembly Annotation
 ### 2.8.1 BRAKER3
-BRAKER3 is a software which was used for structural annotation of the genome, meaning the identification of introns, exons and such in the assembled genome.
+BRAKER3 is a automated structural annotation software which can be used with RNA-seq. BRAKER3 identifies introns and exons in the assembly by using the mapped RNA-reads. BRAKER3 identified 19,019 introns in the assembly and over 20,000 exons.
 
 ### 2.8.2 EggNOGmapper
-EhhNOGmapper is a functional annotation softwares and annotates the identified genes in the genome based on the .aa and .gtf files from BRAKER3.
+EggNOGmapper is a functional annotation softwares and annotates the identified genes in the given genome. EggNOGmapper found 1908 proteins based on the .aa and .gtf files from BRAKER3. From the 1908 annotated proteins 43 were classified as unknown, and 112 were not annotated at all even though they were detected as a hypothetical protein.

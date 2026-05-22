@@ -1,5 +1,5 @@
 # Discussion
-Chromosome 3 of the moss Niphotrichum japonicum got assembled, evaluated, and annotated. From these steps a differential analysis could be done using RNA-seq and gaining knowledge on which genes were upregulated and downregulated during heat stress compared to when not exposed to stress.
+Using the data from (Zhou et al. 2023) chromosome 3 of the moss Niphotrichum japonicum got assembled, evaluated, and annotated. From these steps a differential analysis could be done using RNA-seq and gaining knowledge on which genes were upregulated and downregulated during heat stress compared to when not exposed to stress.
 
 Notable things to discuss was the pre-processing of the RNA reads. When running fastQC again a notable thing was that the quality of the reads looked very similar except that the ends had more of a sharper dip down than before, but which lead to a greater increase in quality at the ends. Another notable thing is at first glance the number of conserved sequences found in the assembly by BUSCO is quite low, being at around 10%. But in the context of this only being one of the 14 chromosomes then the value starts to make sense. BUSCO also detected 44 contigs in the assembly, which indicates that the contigs are relativly small. Other notable things was the scores from QUAST. QUAST determined the assembly to have a N50 score of 2,874,052, which means that the assembly is of high quality. The NGA50 score was 2,874,052 which also indicates that the genome is of high quality. Despite the good assembly evaluation, something must have gone wrong on the way because after performing eggNOGmapper and looking through the hits, many of the genes no annotation at all. This makes me believe that something must have gone wrong with BRAKER3 since that was the main input to eggNOGmapper
 
@@ -14,11 +14,14 @@ The aim of the project were to assemble chromosome 3 from the moss Niphotrichum 
 
 ## Sources
 Blanco A, Blanco G. 2017. Medical biochemistry. Elsevier, Academic Press, London San Diego, CA.
-
-
 de Koning H, Diallinas G. 2000. Nucleobase transporters (review). Molecular Membrane Biology 17: 75–94.
+
+
 Hu C, Yang J, Qi Z, Wu H, Wang B, Zou F, Mei H, Liu J, Wang W, Liu Q. 2022. Heat shock proteins: Biological functions, pathological roles, and therapeutic opportunities. MedComm 3: e161.
 
 
 Kadowaki H, Nagai A, Maruyama T, Takami Y, Satrimafitrah P, Kato H, Honda A, Hatta T, Natsume T, Sato T, Kai H, Ichijo H, Nishitoh H. 2015. Pre-emptive Quality Control Protects the ER from Protein Overload via the Proximity of ERAD Components and SRP. Cell Reports 13: 944–956.
+
+
+Zhou X, Peng T, Zeng Y, Cai Y, Zuo Q, Zhang L, Dong S, Liu Y. 2023. Chromosome-level genome assembly of Niphotrichum japonicum provides new insights into heat stress responses in mosses. Frontiers in Plant Science, doi 10.3389/fpls.2023.1271357.
 

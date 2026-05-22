@@ -7,7 +7,7 @@ EggNOGmapper is a functional annotation softwares and annotates the identified g
 
 <div align="center">
 <p><em>
-Table XXX. A table conatining results from eggNOGmapper
+Table 6. A table conatining results from eggNOGmapper
 
 ||Total Number of Hits|Percentage of all hits|
 |---|---|---|

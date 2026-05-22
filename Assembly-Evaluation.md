@@ -1,6 +1,7 @@
 ## 2.4 Assembly Evaluation
 ### 2.4.1 Bandage
-Bandage is a software which is used to visualize de novo assembly graphs. The image below was the resulting graph from the flye output:
+Bandage is a software which is used to visualize de novo assembly graphs. The image below shows the visualized assembly from flye, which was not polished. The image is rather contingous with some loops and a pair of longer contigs were not assembled togheter with the rest, the other contigs are really small.
+The image below was the resulting graph from the flye output:
 
 <img width="500" height="300" alt="bandage_results" src="https://github.com/user-attachments/assets/db06e5fb-20d8-4acc-9428-7bb51c0aa54c" />
 

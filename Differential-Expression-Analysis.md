@@ -4,7 +4,7 @@ FeatureCounts is a program which counts exons or reads which maps to a specific 
 
 <div align="center">
 <p><em>
-Table 1. A table conatining the the results from FeatureCounts
+Table 7. A table conatining the the results from FeatureCounts
 
 
 |Status|Control 1|Control 2|Control 3|Heat Treated 1|Heat Treated 2|Heat Treated 3|
@@ -52,7 +52,7 @@ The Vulcano plot below, in figure 9, shows the 15 most significant genes and the
 
 <div align="center">
 <p><em>
-Table 2. A table conatining the the labels of the most significant proteins, their annotation from EggNOGmapper, and their regulation.
+Table 8. A table conatining the the labels of the most significant proteins, their annotation from EggNOGmapper, and their regulation.
 </em></p>
 
 |Label|Information About Protein|Regulation|

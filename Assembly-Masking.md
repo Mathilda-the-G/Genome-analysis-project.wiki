@@ -1,5 +1,4 @@
 ## 2.6 Assembly Masking
-### 2.6.1 RepeatModeler
-RepeatModeler was used to create a database for RepeatMasker using the polished genome from pilon.
-### 2.6.2 Repeat Masker
-Repeat masker was used to mask the genome of repeatative sequences which are difficult for some softwares to handle.
+### 2.6.1 Repeat Masker
+RepeatMasker is a software for masking genomes, which maskes it easier for other softwares to read the relevent parts of the genome. RepeatMasker uses a database which it uses to create a database for the repeating sequences which aren't well annotated for this moss species. After the databse was created 
+RepeatMasker was used to mask the genome of repeatative sequences which are difficult for some softwares to handle. When masking softmasking was used as a flag to make softwares be able to use the parts which are masked and not make them completely off limits.

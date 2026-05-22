@@ -1,6 +1,6 @@
 # Discussion
 When doing the DNA reads pre-processing the results looks overall better after trimming, than before. Things that were noted were that the last parts of the reads which were of worse quality were the parts which improved the most after trimming.
-After assemblying the ONT long reads with flye the results were visualized with bandage, see the tab [[Genome Evaluation]] figure 
+After assemblying the ONT long reads with flye the results were visualized with bandage, see the tab [[Figure 3]]
 
 - Flye
 

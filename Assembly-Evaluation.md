@@ -28,7 +28,7 @@ QUAST is an assembly evaluation tool which calculated the N50 score of the assem
 
 <div align="center">
 <p><em>
-Table XXX. A table from BUSCO summary.
+Table 2. A table from BUSCO summary.
 
 | Metric | Value |
 |---|---:|
@@ -47,7 +47,7 @@ Table XXX. A table from BUSCO summary.
 
 <div align="center">
 <p><em>
-Table XXX. A table from BUSCO on assembly statistics.
+Table 3. A table from BUSCO on assembly statistics.
 
 | Metric | Value |
 |---|---:|

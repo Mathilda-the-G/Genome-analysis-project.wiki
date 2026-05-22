@@ -1,4 +1,30 @@
 # Discussion
+- DNA pre-processing
+
+- Flye
+
+- BWA
+
+- Pilon
+
+- RNA pre-processing
+
+- Hisat2
+
+- RepeatModeler
+- RepeatMasker
+
+- BRAKER3
+
+- EggNOGmapper
+
+- FeatureCounts
+
+- DESeq2
+
+- DE analysis
+
+***
 Chromosome 3 of the moss Niphotrichum japonicum got assembled, evaluated, and annotated. From these steps a differential analysis could be done using RNA-seq and gaining knowledge on which genes were upregulated and downregulated during heat stress compared to when not exposed to stress.
 
 From the differential expression analysis-section one can read that the top 5 most significant proteins are: nucleobase transporter, Transitional Endoplasmic Reticulum ATPase, YGGT family according to EggNOGmapper, EggNOGmapper did not find anything, and Heat shock protein. Out of the most significant proteins only 6 had matched on Gene Ontology (GO) or KEGG, and the rest has some annotation but no matches for GO or KEGG. 

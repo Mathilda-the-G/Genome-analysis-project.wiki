@@ -8,3 +8,14 @@ Future work would include taking a look at the structural annotation from BRAKER
 
 # Conclusion
 The aim of the project were to assemble chromosome 3 from the moss Niphotrichum japonicum, as well as evaluate the assembly, annotate the genome, and indentify differentially expressed proteins. All of this was completed within the time frame set up for the project. From the differential expression analysis mostly stress related proteins and membrane proteins were found to be the most significant.
+
+## Sources
+Blanco A, Blanco G. 2017. Medical biochemistry. Elsevier, Academic Press, London San Diego, CA.
+
+
+de Koning H, Diallinas G. 2000. Nucleobase transporters (review). Molecular Membrane Biology 17: 75–94.
+Hu C, Yang J, Qi Z, Wu H, Wang B, Zou F, Mei H, Liu J, Wang W, Liu Q. 2022. Heat shock proteins: Biological functions, pathological roles, and therapeutic opportunities. MedComm 3: e161.
+
+
+Kadowaki H, Nagai A, Maruyama T, Takami Y, Satrimafitrah P, Kato H, Honda A, Hatta T, Natsume T, Sato T, Kai H, Ichijo H, Nishitoh H. 2015. Pre-emptive Quality Control Protects the ER from Protein Overload via the Proximity of ERAD Components and SRP. Cell Reports 13: 944–956.
+

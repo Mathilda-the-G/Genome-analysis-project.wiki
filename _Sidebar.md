@@ -2,10 +2,10 @@
 - [[Home]]
 - [[Project plan]]
 - Methods and Results
-  - [[DNA Reads Pre-Processing]]
+  - [[DNA Pre-Processing]]
   - [[Genome Assembly]]
   - [[Assembly Evaluation]]
-  - [[RNA Reads Pre-Processing]]
+  - [[RNA Pre-Processing]]
   - [[Assembly Masking]]
   - [[RNA Mapping]]
   - [[Assembly Annotation]]

@@ -5,6 +5,7 @@ HISAT2 was used to align the RNA reads to the assembled genome. The mapping was 
 
 <div align="center">
 <p><em>
+
 Table XXX. A table with the percetange of mapped reads for each file from hisat2.
 |File|Percentage of mapped genes|
 |---|---|

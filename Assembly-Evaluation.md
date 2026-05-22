@@ -27,10 +27,8 @@ BUSCO was used to determine the quality of the assembly. When running BUSCO ´vi
 QUAST is an assembly evaluation tool which calculated the N50 score of the assembly, which represents the shortest contig at 50% of the assembly length. QUAST calculated the N50 score to be 2874052 and the NGA50 score to be 2874052. The high N50 score is a sign of a great assembly and the NGA50 score is a sign of an assembly without missassemblies.
 
 <div align="center">
-
-## BUSCO and Assembly Statistics
-
-### BUSCO Summary
+<p><em>
+Table XXX. A table from BUSCO summary.
 
 | Metric | Value |
 |---|---:|
@@ -48,7 +46,8 @@ QUAST is an assembly evaluation tool which calculated the N50 score of the assem
 </div>
 
 <div align="center">
-### Assembly Statistics
+<p><em>
+Table XXX. A table from BUSCO on assembly statistics.
 
 | Metric | Value |
 |---|---:|

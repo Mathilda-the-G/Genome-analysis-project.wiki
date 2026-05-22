@@ -5,14 +5,16 @@ Flye is an essembling software which assemblies de novo assemblies from long rea
 <div align="center">
 <p><em>
 Table 1. A table from flye output.
+
 | Metric | Value |
-|---|---:|
+|---|---|
 | Total length | 16,800,886 |
 | Fragments | 44 |
 | Fragment N50 | 2,868,804 |
 | Largest fragment | 3,917,884 |
 | Scaffolds | 0 |
 | Mean coverage | 577× |
+
 </div>
 
 ### 2.3.2 BWA-mem2

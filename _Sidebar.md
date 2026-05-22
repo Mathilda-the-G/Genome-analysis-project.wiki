@@ -1,5 +1,6 @@
 # Contents
 - [[Home]]
+- [[Project plan]]
 - Methods and Results
   - [[DNA Reads Pre-Processing]]
   - [[Genome Assembly]]

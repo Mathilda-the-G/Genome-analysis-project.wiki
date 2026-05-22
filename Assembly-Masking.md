@@ -3,6 +3,10 @@
 RepeatMasker is a software for masking genomes, which maskes it easier for other softwares to read the relevent parts of the genome. RepeatMasker uses a database which it uses to create a database for the repeating sequences which aren't well annotated for this moss species. After the databse was created 
 RepeatMasker was used to mask the genome of repeatative sequences which are difficult for some softwares to handle. When masking softmasking was used as a flag to make softwares be able to use the parts which are masked and not make them completely off limits.
 
+<div align="center">
+<p><em>
+Table 1. A table from the RepeatMasker results.
+
 | Metric | Value |
 |---|---|
 | File name | `pilon.fasta` |
@@ -10,8 +14,13 @@ RepeatMasker was used to mask the genome of repeatative sequences which are diff
 | Total length | 16,829,946 bp |
 | GC content | 41.83% |
 | Bases masked | 3,114,856 bp (18.51%) |
+</div>
 
 
+
+<div align="center">
+<p><em>
+Table 2. Another table from the RepeatMasker results.
 
 | Repeat Class | Number of Elements | Occupied Length (bp) | Percentage of Genome |
 |---|---:|---:|---:|
@@ -34,3 +43,4 @@ RepeatMasker was used to mask the genome of repeatative sequences which are diff
 | Rolling-circles | 0 | 0 | 0.00% |
 | Unclassified | 5,689 | 2,319,906 | 13.78% |
 | **Total interspersed repeats** | — | **3,114,856** | **18.51%** |
+</div>
